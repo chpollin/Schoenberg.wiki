@@ -33,3 +33,28 @@
   <item>III. Pierrot lunaire.</item>
 </list>
 ```
+
+### Einbindung der Digitalisate
+
+* `@start` referenziert auf das `<pb n="1" xml:id="page.1"/>`
+* `@url` Dateiname des Digitalisats
+
+```
+<facsimile>
+  <surface start="#page.1">
+    <graphic url="1913_07_08_6852_1.jpg" xml:id="IMG.1"/>
+  </surface>
+  <surface start="#page.2">
+    <graphic url="1913_07_08_6852_2.jpg" xml:id="IMG.2"/>
+  </surface>
+  <surface start="#page.3">
+    <graphic url="1913_07_08_6852_3.jpg" xml:id="IMG.3"/>
+  </surface>
+  <surface start="#page.4">
+    <graphic url="1913_07_08_6852_4.jpg" xml:id="IMG.4"/>
+  </surface>
+  <surface start="#page.5">
+    <graphic url="1913_07_08_6852_5.jpg" xml:id="IMG.5"/>
+  </surface>
+</facsimile>
+```
