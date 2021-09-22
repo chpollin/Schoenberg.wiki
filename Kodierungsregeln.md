@@ -58,3 +58,11 @@
   </surface>
 </facsimile>
 ```
+
+### Seiten und Zeilenumbruch
+
+* @n Seitenanzahl
+
+`<pb n="1" xml:id="page.1"/>`
+
+`<lb/>`
