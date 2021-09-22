@@ -79,3 +79,11 @@
 
 * Einkreisungen: `@rend = circle` 
 * "Einkastelungen": `@rend = rectangle`
+
+### Position
+
+Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden. 
+
+* `@rend = left|right|center`
+
+`<metamark rend="right">I</metamark>`
