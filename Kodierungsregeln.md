@@ -66,3 +66,16 @@
 `<pb n="1" xml:id="page.1"/>`
 
 `<lb/>`
+
+### supplied
+
+`<supplied cert="high">mö</supplied>chte.`
+
+### Gaps
+
+`<gap reason="lost" quantity="2" unit="chars"/>`
+
+### Sonstige
+
+* Einkreisungen: `@rend = circle` 
+* "Einkastelungen": `@rend = rectangle`
