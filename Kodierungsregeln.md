@@ -22,7 +22,7 @@
 
 ### Listen
 
-*Über `@rend` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
+* Über `@rend` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
 
 `@rend="simple|bulleted|numbered"`
 
