@@ -14,3 +14,22 @@
   <add place="superlinear">etwas</add>
 </subst>
 ```
+### Hinzufügungen
+
+* Über der Zeile: `<add place="above">`
+* Unter der Zeile: `<add place="below">`
+* Innerhalb der Zeile: `<add place="inline">`
+
+### Listen
+
+*Über `@rend` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
+
+`@rend="simple|bulleted|numbered"`
+
+```
+<list rend="simple">
+  <item>I. 6 Klavierstücke</item>
+  <item>II. Lied für Harm. Celesta u. Harfe</item>
+  <item>III. Pierrot lunaire.</item>
+</list>
+```
