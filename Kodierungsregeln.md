@@ -4,3 +4,13 @@
 
 * Fett: `<hi rend="bold">`
 * Unterstrichen: `<hi rend="underline">`
+  * `<hi rend="underline">Bläser-Partituren-Stimmen</hi>`
+
+### Streichungen
+
+```
+<subst>
+  <del rend="strikethrough">das</del>
+  <add place="superlinear">etwas</add>
+</subst>
+```
