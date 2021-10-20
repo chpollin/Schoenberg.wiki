@@ -11,7 +11,7 @@
 ```
 <subst>
   <del rend="strikethrough">das</del>
-  <add place="superlinear">etwas</add>
+  <add place="above">etwas</add>
 </subst>
 ```
 ### Hinzufügungen
