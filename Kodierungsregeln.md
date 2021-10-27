@@ -5,10 +5,15 @@
 * Fett: `<hi rend="bold">`
 * Unterstrichen: `<hi rend="underline">`
   * `<hi rend="underline">Bläser-Partituren-Stimmen</hi>`
-  * `<hi rendition="#uu"> doppelt unterstrichen
+  * `<hi rend="underline double">`
+  * `<hi rend="underline dotted">`
 * Einkreisungen: `@rend = circle` 
 * "Einkastelungen": `@rend = rectangle`
 * kursiv: `@rend = italic`
+* hochgestellt: `@rend = superscript`
+* Anstreichung am Rand: `<p rend="line left">` auch right|left|top|bottom 
+
+* Kombination mehrere Werte z.B.: `<hi rend="superscript underline">`
 
 ### Streichungen
 
@@ -18,6 +23,8 @@
   <add place="above">etwas</add>
 </subst>
 ```
+* Überschreibung: `<del rend="overwritten">`
+
 ### Hinzufügungen
 
 * Über der Zeile: `<add place="above">`
@@ -79,10 +86,6 @@
 
 `<gap reason="lost" quantity="2" unit="chars"/>`
 
-### Sonstige
-
-
-
 ### Position
 
 Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden. 
@@ -92,5 +95,26 @@ Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden.
 `<metamark rend="right">I</metamark>`
 
 ### Stempel und Briefköpfe
+
 * `<stamp>` für alle Stempel
-* `<stamp sameAs="#stamp.1">` für Adressstempel
+* `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe
+keine Auszeichnung von Ort und Absender/Empfänger im stamp
+
+### Anrede 
+
+in erste Textzeile integrieren: `<p><seg type="salute">Lieber Herr Direktor</seg> I. ich habe bereits an [...]<p>`
+
+### Kategorisierung Korrespondenzstück
+
+Brief, Telegramm, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
+ggf. Kopie, Entwurf
+```
+<textClass>
+   <keywords>
+      <term>Brief</term>
+      <term>Kopie</term>
+   </keywords>
+</textClass>
+``
+
+### Sonstige
