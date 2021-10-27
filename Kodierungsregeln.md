@@ -5,8 +5,10 @@
 * Fett: `<hi rend="bold">`
 * Unterstrichen: `<hi rend="underline">`
   * `<hi rend="underline">Bläser-Partituren-Stimmen</hi>`
+  * `<hi rendition="#uu"> doppelt unterstrichen
 * Einkreisungen: `@rend = circle` 
 * "Einkastelungen": `@rend = rectangle`
+* kursiv: `@rend = italic`
 
 ### Streichungen
 
@@ -90,5 +92,5 @@ Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden.
 `<metamark rend="right">I</metamark>`
 
 ### Stempel und Briefköpfe
-`</stamp>`
-
+* `<stamp>` für alle Stempel
+* `<stamp sameAs="#stamp.1">` für Adressstempel
