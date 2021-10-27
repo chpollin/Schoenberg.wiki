@@ -1,10 +1,12 @@
-### Unterstreichung, Fett
+### Hervorhebungen
 
 @rend markiert etwas wie es in der Quelle ist und @rendition wie es dargestellt werden soll (zB in einem CSS)
 
 * Fett: `<hi rend="bold">`
 * Unterstrichen: `<hi rend="underline">`
   * `<hi rend="underline">Bläser-Partituren-Stimmen</hi>`
+* Einkreisungen: `@rend = circle` 
+* "Einkastelungen": `@rend = rectangle`
 
 ### Streichungen
 
@@ -77,8 +79,7 @@
 
 ### Sonstige
 
-* Einkreisungen: `@rend = circle` 
-* "Einkastelungen": `@rend = rectangle`
+
 
 ### Position
 
@@ -87,3 +88,7 @@ Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden.
 * `@rend = left|right|center`
 
 `<metamark rend="right">I</metamark>`
+
+### Stempel und Briefköpfe
+`</stamp>`
+
