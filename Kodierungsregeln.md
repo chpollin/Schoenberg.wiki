@@ -84,7 +84,29 @@
 
 ### Gaps
 
-`<gap reason="lost" quantity="2" unit="chars"/>`
+chars, words, lines, pages
+* Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
+* Durchstreichung, Text darunter unleserlich: `<gap rend="strikethrough" reason="illegible" quantity="2" unit="chars"/>` 
+
+### Abkürzungen
+
+Auflösung plus Normalisierung:
+```
+<choice>
+     <abbr>Ctrbss</abbr>
+     <expan>Contrabass</expan>
+     <expan>
+        <reg>Kontrabass</reg>
+     </expan>
+</choice>
+```
+Unterführungszeichen:
+```
+<choice>
+     <orig>" "</orig>
+     <reg>Bei den</reg>
+</choice> 
+```
 
 ### Position
 
@@ -97,12 +119,12 @@ Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden.
 ### Stempel und Briefköpfe
 
 * `<stamp>` für alle Stempel
-* `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe
+* `<stamp sameAs="#stamp.1">` für Adressstempel und Briefköpfe; 
 keine Auszeichnung von Ort und Absender/Empfänger im stamp
 
 ### Anrede 
 
-in erste Textzeile integrieren: `<p><seg type="salute">Lieber Herr Direktor</seg> I. ich habe bereits an [...]<p>`
+ggf. in erste Textzeile integrieren: `<p><seg type="salute">Lieber Herr Direktor</seg> I. ich habe bereits an [...]<p>`
 
 ### Kategorisierung Korrespondenzstück
 
@@ -116,5 +138,8 @@ ggf. Kopie, Entwurf
    </keywords>
 </textClass>
 ``
+### 2 Briefe in einem Dokument
+angeklebte, Entwurf auf Rückseite wird normalerweise getrennt, sonst neue `<div>`
+
 
 ### Sonstige
