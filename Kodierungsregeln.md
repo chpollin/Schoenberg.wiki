@@ -31,6 +31,16 @@
 * Unter der Zeile: `<add place="below">`
 * Innerhalb der Zeile: `<add place="inline">`
 
+von author, addressee, person, unknow
+* `<add place="above" hand="#Hoffmann">` 
+
+### Korrektur Herausgeber
+```
+<choice>
+   <orig>to</orig>
+   <corr>too</corr>
+</choice>
+ 
 ### Listen
 
 * Über `@rend` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
