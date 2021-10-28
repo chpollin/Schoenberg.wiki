@@ -69,7 +69,6 @@
   </surface>
 </facsimile>
 ```
-
 ### Seiten und Zeilenumbruch
 
 * @n Seitenanzahl
@@ -77,6 +76,9 @@
 `<pb n="1" xml:id="page.1"/>`
 
 `<lb/>`
+
+Abtrennung im Wort mit Abtrennungszeichen: `<g ref="#typoHyphen"/><lb break="no"/>`
+Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>`
 
 ### supplied
 
@@ -90,14 +92,11 @@ chars, words, lines, pages
 
 ### Abkürzungen
 
-Auflösung plus Normalisierung:
+Auflösung:
 ```
 <choice>
      <abbr>Ctrbss</abbr>
      <expan>Contrabass</expan>
-     <expan>
-        <reg>Kontrabass</reg>
-     </expan>
 </choice>
 ```
 Unterführungszeichen:
@@ -126,8 +125,63 @@ keine Auszeichnung von Ort und Absender/Empfänger im stamp
 
 ggf. in erste Textzeile integrieren: `<p><seg type="salute">Lieber Herr Direktor</seg> I. ich habe bereits an [...]<p>`
 
-### Kategorisierung Korrespondenzstück
 
+### 2 Briefe in einem Dokument
+angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich
+
+### Header
+
+* titleStmt 
+Brieftitel, Projektteam
+```
+<title>Arnold Schönberg an Universal-Edition, 8. Juli 1913</title>
+    <respStmt>
+          <persName>
+              <forename>Therese</forename>
+              <surname>Muxeneder</surname>
+           </persName>
+           <resp>
+               <term>Projektleitung</term>
+               <term>Herausgeberschaft</term>
+           </resp>
+      </respStmt>
+```
+
+* publicationStmt
+```
+<publisher ref="http://d-nb.info/gnd/10000022-8">Arnold Schönberg Center</publisher>
+<pubPlace>Wien</pubPlace>
+<publisher ref="http://d-nb.info/gnd/10060012-8">Wissenschaftszentrum Arnold Schönberg und die Wiener Schule an der Universität für Musik und            darstellende Kunst Wien</publisher>
+<availability>
+    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-ShareAlike 4.0 International (CC BY-NC-SA) 4.0)</licence>
+</availability>
+
+```
+* seriesStmt
+```
+
+<title>The Correspondence between Arnold Schönberg and his Publishers Universal-Edition and Verlag Dreililien. A Critical Hybrid Edition</title>
+    <editor>Therese Muxeneder</editor>
+    <editor>Katharina Bleier</editor>
+```
+* msDesc
+
+```
+<msIdentifier>
+   <settlement><placeName key="#">Washington, D.C.</settlement>
+   <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
+   <repository>Music Division</repository>
+   <collection>Arnold Schoenberg Collection</collection>
+   <altIdentifier>
+      <settlement key="#"><placeName>Wien</placeName></settlement>
+      <institution>Arnold Schönberg Center</institution>
+      <idno type="signature">ASCC ID 23854</idno>
+   </altIdentifier>
+</msIdentifier>
+ ```              
+
+
+* Kategorisierung Korrespondenzstück
 Brief, Telegramm, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
 ggf. Kopie, Entwurf
 ```
@@ -138,8 +192,5 @@ ggf. Kopie, Entwurf
    </keywords>
 </textClass>
 ```
-### 2 Briefe in einem Dokument
-angeklebte, Entwurf auf Rückseite wird normalerweise getrennt, sonst neue `<div>`
-
 
 ### Sonstige
