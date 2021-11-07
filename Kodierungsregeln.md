@@ -106,8 +106,8 @@ chars, words, lines, pages
 Auflösung:
 ```
 <choice>
-     <abbr>Ctrbss</abbr>
-     <expan>Contrabass</expan>
+     <abbr>P.T.</abbr>
+     <expan>pleno titulo</expan>
 </choice>
 ```
 Unterführungszeichen:
@@ -117,6 +117,9 @@ Unterführungszeichen:
      <reg>Bei den</reg>
 </choice> 
 ```
+Instrumente
+
+`<ref target="http://d-nb.info/gnd/4032300-6">Ctrbss</ref>`
 
 ### Position
 
