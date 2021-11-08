@@ -206,5 +206,10 @@ ggf. Kopie, Entwurf
    </keywords>
 </textClass>
 ```
+### Stellenkommentar
 
+`<seg type="comment>
+    <orig>Ich bin die auserwählte Passage im Orginaltext</orig>
+    <note xml:id="xxx"><ref target=url"<Korrekturabzug (Probeseite)</ref> von S. 4 (T. 5–12) und du bist meine Sachanmerkung!</note>
+ </seg>`
 ### Sonstige
