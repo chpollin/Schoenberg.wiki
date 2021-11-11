@@ -119,7 +119,7 @@ Unterführungszeichen:
 ```
 Instrumente
 
-`<ref target="http://d-nb.info/gnd/4032300-6">Ctrbss</ref>`
+`<term type="instrument" target="http://d-nb.info/gnd/4032300-6">Ctrbss</ref>`
 
 ### Position
 
