@@ -94,6 +94,7 @@ Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>`
 ### supplied
 
 `<supplied cert="high">mö</supplied>chte.`
+`<supplied>[...]</supplied>`
 
 ### Gaps
 
@@ -215,3 +216,4 @@ ggf. Kopie, Entwurf
 ### Sonstige
 
 P.S. `<postscript>`
+Unterschrift `<signed>`
