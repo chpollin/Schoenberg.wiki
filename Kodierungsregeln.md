@@ -241,10 +241,6 @@ ggf. Kopie, Entwurf
    </keywords>
 </textClass>
 ```
-### Verweise im Text
-
-* `<anchor type="target" xml:id="start_ylj_yd1_ppb"/>Das ist der Anfang und mein Verweisziel<anchor type="target" xml:id="stop_ylj_yd1_ppb"/>
-*  `<ref target="beispiel_document/#start_ylj_yd1_ppb">An dieser Stelle will ich auf den Anfang verweisen...</ref>'
 
 ### Stellenkommentar
 
@@ -252,6 +248,7 @@ ggf. Kopie, Entwurf
     <orig>Ich bin die auserwählte Passage im Originaltext</orig>
     <note xml:id="xxx"><ref target=url"<Korrekturabzug (Probeseite)</ref> von S. 4 (T. 5–12) und du bist meine Sachanmerkung!</note>
  </seg>`
+
 ### Sonstige
 
 * P.S. `<postscript>`
