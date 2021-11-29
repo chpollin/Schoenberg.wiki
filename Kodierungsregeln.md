@@ -146,6 +146,8 @@ Auflösung:
      <expan>pleno titulo</expan>
 </choice>
 ```
+_[ediarum.Base]_
+
 Unterführungszeichen:
 ```
 <choice>
@@ -160,8 +162,8 @@ Instrumente
 ### Position
 Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
 * zentriert: `<p rendition="#c">` _[ediarum.Base]_
-* rechts: <p rendition="#r">
-* links: <p rendition="#l">
+* rechts: `<p rendition="#r">`
+* links: `<p rendition="#l">`
 
 `<metamark rendition="#r">I</metamark>`
 
