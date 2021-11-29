@@ -70,6 +70,24 @@ von author, addressee, person, unknow
   <item>III. Pierrot lunaire.</item>
 </list>
 ```
+### horizontale Trennlinie
+* `<milestone unit="section" rendition="#hr"/>`
+
+### Position
+* zentriert: <p rendition="#c">
+* zentriert: <p rendition="#c">
+* zentriert: <p rendition="#c">
+
+### Vorgedruckt
+* `<hi rendition="#mPrint">`
+
+
+### Einbindung der Musiknotationen als Bilder
+```
+<figure hand="#Schönberg" facs="1914_06_03_23854/note_example/note_example1.jpg">
+  <figDesc>Notenbeispiel</figDesc>
+</figure>
+```
 
 ### Einbindung der Digitalisate
 
