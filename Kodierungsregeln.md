@@ -8,6 +8,7 @@
 * Einkreisungen: `@rend = circle` 
 * "Einkastelungen": `@rend = rectangle`
 * kursiv: `<hi rendition="#i">` _[ediarum.Base]_
+* gesperrt: `<hi rendition="#g">` _[ediarum.Base]_
 * hochgestellt: `<hi rendition="#sup>` _[ediarum.Base]_
 * Anstreichung am Rand: `<p rend="line left">` auch right|left|top|bottom 
 
@@ -59,7 +60,7 @@ von author, addressee, person, unknow
  
 ### Listen
 
-* Über `@rendition` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
+* Über `@type` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
 
 `@rendition="simple|bulleted|numbered"`
 
@@ -156,9 +157,9 @@ Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werd
 
 `<metamark rendition="#r">I</metamark>`
 
-### Handgeschriebene Hinzufügung
+### Handgeschriebene Anmerkung
 
-* `<note place="left" hand="#Schönberg" type="handwritten">`
+* `<note place="left" hand="#Schönberg" type="handwritten">` _[ediarum.Base]_
 
 ### Stempel und Briefköpfe
 
