@@ -2,18 +2,18 @@
 
 @rend markiert etwas wie es in der Quelle ist und @rendition wie es dargestellt werden soll (zB in einem CSS)
 
-* Fett: `<hi rend="bold">`
-* Unterstrichen: `<hi rend="underline">`
-  * `<hi rend="underline">Bläser-Partituren-Stimmen</hi>`
-  * `<hi rend="underline double">`
-  * `<hi rend="underline dotted">`
+* Fett: `<hi rendition="#b">`
+* Unterstrichen: `<hi rendition="#u">`
+  * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`
+  * `<hi rendition="#uu">`
+  * `<hi rendition="#u dotted">`
 * Einkreisungen: `@rend = circle` 
 * "Einkastelungen": `@rend = rectangle`
-* kursiv: `@rend = italic`
-* hochgestellt: `@rend = superscript`
+* kursiv: `<hi rendition="#i"># `
+* hochgestellt: `<hi rendition="#sup>`
 * Anstreichung am Rand: `<p rend="line left">` auch right|left|top|bottom 
 
-* Kombination mehrere Werte z.B.: `<hi rend="superscript underline">`
+* Kombination mehrere Werte z.B.: `<hi rendition="#sup #u">`
 
 ### Streichungen
 
