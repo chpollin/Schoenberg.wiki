@@ -17,19 +17,24 @@
 
 ### Streichungen
 
+* Tilgung durch Streichung: `<del rendition="#s">`
+* Tilgung durch Überschreibung: `<del rendition="#ow">`
+* Tilgung durch Radieren: `<del rendition="#erased">`
+
 ```
 <subst>
-  <del rend="strikethrough">das</del>
-  <add place="above">etwas</add>
+  <del rendition="#s">das</del>
+  <add place="superlinear">etwas</add>
 </subst>
 ```
-* Überschreibung: `<del rend="overwritten">`
 
 ### Hinzufügungen
 
-* Über der Zeile: `<add place="above">`
-* Unter der Zeile: `<add place="below">`
-* Innerhalb der Zeile: `<add place="inline">`
+* Über der Zeile: `<add place="superlinear">`
+* Unter der Zeile: `<add place="sublinear">`
+* Innerhalb der Zeile: `<add place="intralinear">`
+* Rechts der Zeile: `<add place="right">`
+* Links der Zeile: `<add place="left">`
 
 von author, addressee, person, unknow
 * `<add place="above" hand="#Hoffmann">` 
