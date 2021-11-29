@@ -43,15 +43,17 @@ von author, addressee, person, unknow
 
 ### Lesbarkeit
 
-* `<unclear reason="illegible" cert="high|medium|low|unkown">`
+* `<unclear reason="illegible" cert="high|medium|low|unkown">` _[ediarum.Base]_
 
 ### Korrektur durch den Herausgeber
+
 ```
 <choice>
    <sic>to</orig>
    <corr>too</corr>
 </choice>
 ```
+_[ediarum.Base]_
 
 ### Normalisierte Schreibung
 ```
@@ -60,6 +62,7 @@ von author, addressee, person, unknow
   <reg>Klarinette</reg>
 </choice>
 ```
+_[ediarum.Base]_
  
 ### Listen
 
@@ -75,10 +78,10 @@ von author, addressee, person, unknow
 </list>
 ```
 ### horizontale Trennlinie
-* `<milestone unit="section" rendition="#hr"/>`
+* `<milestone unit="section" rendition="#hr"/>` _[ediarum.Base]_
 
 ### Vorgedruckt
-* `<hi rendition="#mPrint">`
+* `<hi rendition="#mPrint">` _[ediarum.Base]_
 
 ### Einbindung der Musiknotationen als Bilder
 ```
@@ -86,6 +89,8 @@ von author, addressee, person, unknow
   <figDesc>Notenbeispiel</figDesc>
 </figure>
 ```
+_[ediarum.Base]_
+
 ### Einbindung der Digitalisate
 
 * `@start` referenziert auf das `<pb n="1" xml:id="page.1"/>`
@@ -118,19 +123,19 @@ von author, addressee, person, unknow
 
 `<lb/>`
 
-Abtrennung im Wort mit Abtrennungszeichen: `<g ref="#typoHyphen"/><lb break="no"/>`
-Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>`
+Abtrennung im Wort mit Abtrennungszeichen: `<g ref="#typoHyphen"/><lb break="no"/>` _[ediarum.Base]_
+Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>` _[ediarum.Base]_
 
 ### supplied
 
-* `<supplied cert="high">mö</supplied>chte.`
+* `<supplied cert="high">mö</supplied>chte.` _[ediarum.Base]_
 * `<supplied>[...]</supplied>`
 
 ### Gaps
 
 chars, words, lines, pages
-* Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>`
-* Durchstreichung, Text darunter unleserlich: `<gap rend="strikethrough" reason="illegible" quantity="2" unit="chars"/>` 
+* Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>` _[ediarum.Base]_
+* Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>` 
 
 ### Abkürzungen
 
