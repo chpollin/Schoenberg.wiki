@@ -73,14 +73,8 @@ von author, addressee, person, unknow
 ### horizontale Trennlinie
 * `<milestone unit="section" rendition="#hr"/>`
 
-### Position
-* zentriert: <p rendition="#c">
-* zentriert: <p rendition="#c">
-* zentriert: <p rendition="#c">
-
 ### Vorgedruckt
 * `<hi rendition="#mPrint">`
-
 
 ### Einbindung der Musiknotationen als Bilder
 ```
@@ -88,7 +82,6 @@ von author, addressee, person, unknow
   <figDesc>Notenbeispiel</figDesc>
 </figure>
 ```
-
 ### Einbindung der Digitalisate
 
 * `@start` referenziert auf das `<pb n="1" xml:id="page.1"/>`
@@ -156,12 +149,16 @@ Instrumente
 `<term type="instrument" target="http://d-nb.info/gnd/4032300-6">Ctrbss</ref>`
 
 ### Position
+Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
+* zentriert: `<p rendition="#c">` _[ediarum.Base]_
+* rechts: <p rendition="#r">
+* links: <p rendition="#l">
 
-Mit @rend kann jedes Element links, rechts oder in der Mitte zentriert werden. 
+`<metamark rendition="#r">I</metamark>`
 
-* `@rend = left|right|center`
+### Handgeschriebene Hinzufügung
 
-`<metamark rend="right">I</metamark>`
+* `<note place="left" hand="#Schönberg" type="handwritten">`
 
 ### Stempel und Briefköpfe
 
