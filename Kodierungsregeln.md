@@ -4,13 +4,16 @@
 * Unterstrichen: `<hi rendition="#u">` _[ediarum.Base]_
   * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`
   * `<hi rendition="#uu">` _[ediarum.Base]_
-  * `<hi rendition="#u dotted">`
-* Einkreisungen: `@rend = circle` 
-* "Einkastelungen": `@rend = rectangle`
+  * gepunktete Unterstreichung: `<hi rendition="#ud">` 
+* Einkreisungen: `rendition="#circle` 
+* "Einkastelungen": `rendition="#rectangle`
 * kursiv: `<hi rendition="#i">` _[ediarum.Base]_
 * gesperrt: `<hi rendition="#g">` _[ediarum.Base]_
 * hochgestellt: `<hi rendition="#sup>` _[ediarum.Base]_
-* Anstreichung am Rand: `<p rend="line left">` auch right|left|top|bottom 
+* Anstreichung links am Rand: `<p rendition="#ll">` --> "line left"
+* Anstreichung rechts am Rand: `<p rendition="#rl">` --> "line right"
+* Doppelte Anstreichung links am Rand: `<p rendition="#lll">` --> "line line left"
+* Doppelte Anstreichung rechts am Rand: `<p rendition="#llr">` --> "line line right"
 
 * Kombination mehrere Werte z.B.: `<hi rendition="#sup #u">`
 
