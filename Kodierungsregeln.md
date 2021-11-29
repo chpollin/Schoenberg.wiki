@@ -1,40 +1,38 @@
 ### Hervorhebungen
 
-@rend markiert etwas wie es in der Quelle ist und @rendition wie es dargestellt werden soll (zB in einem CSS)
-
-* Fett: `<hi rendition="#b">`
-* Unterstrichen: `<hi rendition="#u">`
+* Fett: `<hi rendition="#b">` _[ediarum.Base]_
+* Unterstrichen: `<hi rendition="#u">` _[ediarum.Base]_
   * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`
-  * `<hi rendition="#uu">`
+  * `<hi rendition="#uu">` _[ediarum.Base]_
   * `<hi rendition="#u dotted">`
 * Einkreisungen: `@rend = circle` 
 * "Einkastelungen": `@rend = rectangle`
-* kursiv: `<hi rendition="#i"># `
-* hochgestellt: `<hi rendition="#sup>`
+* kursiv: `<hi rendition="#i">` _[ediarum.Base]_
+* hochgestellt: `<hi rendition="#sup>` _[ediarum.Base]_
 * Anstreichung am Rand: `<p rend="line left">` auch right|left|top|bottom 
 
 * Kombination mehrere Werte z.B.: `<hi rendition="#sup #u">`
 
 ### Streichungen
 
-* Tilgung durch Streichung: `<del rendition="#s">`
-* Tilgung durch Überschreibung: `<del rendition="#ow">`
-* Tilgung durch Radieren: `<del rendition="#erased">`
+* Tilgung durch Streichung: `<del rendition="#s">` _[ediarum.Base]_
+* Tilgung durch Überschreibung: `<del rendition="#ow">` _[ediarum.Base]_
+* Tilgung durch Radieren: `<del rendition="#erased">` _[ediarum.Base]_
 
 ```
 <subst>
-  <del rendition="#s">das</del>
+  <del rendition="#s">das</del> 
   <add place="superlinear">etwas</add>
 </subst>
 ```
 ### Hinzufügungen
 
-* Über der Zeile: `<add place="superlinear">`
-* Unter der Zeile: `<add place="sublinear">`
-* Innerhalb der Zeile: `<add place="intralinear">`
-* Rechts der Zeile: `<add place="right">`
-* Links der Zeile: `<add place="left">`
-* Über den ursprünglichen Text: `<add place="across">`
+* Über der Zeile: `<add place="superlinear">` _[ediarum.Base]_
+* Unter der Zeile: `<add place="sublinear">` _[ediarum.Base]_
+* Innerhalb der Zeile: `<add place="intralinear">` _[ediarum.Base]_
+* Rechts der Zeile: `<add place="right">` _[ediarum.Base]_
+* Links der Zeile: `<add place="left">` _[ediarum.Base]_
+* Über den ursprünglichen Text: `<add place="across">` _[ediarum.Base]_
 
 von author, addressee, person, unknow
 * `<add place="above" hand="#Hoffmann">` 
@@ -61,12 +59,12 @@ von author, addressee, person, unknow
  
 ### Listen
 
-* Über `@rend` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
+* Über `@rendition` kann man steuern, ob die Liste mit Punkten, gezählt oder einfach ist.
 
-`@rend="simple|bulleted|numbered"`
+`@rendition="simple|bulleted|numbered"`
 
 ```
-<list rend="simple">
+<list rendition="simple">
   <item>I. 6 Klavierstücke</item>
   <item>II. Lied für Harm. Celesta u. Harfe</item>
   <item>III. Pierrot lunaire.</item>
