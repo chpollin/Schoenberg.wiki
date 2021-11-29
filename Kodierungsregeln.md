@@ -27,7 +27,6 @@
   <add place="superlinear">etwas</add>
 </subst>
 ```
-
 ### Hinzufügungen
 
 * Über der Zeile: `<add place="superlinear">`
@@ -35,15 +34,28 @@
 * Innerhalb der Zeile: `<add place="intralinear">`
 * Rechts der Zeile: `<add place="right">`
 * Links der Zeile: `<add place="left">`
+* Über den ursprünglichen Text: `<add place="across">`
 
 von author, addressee, person, unknow
 * `<add place="above" hand="#Hoffmann">` 
 
-### Korrektur Herausgeber
+### Lesbarkeit
+
+* `<unclear reason="illegible" cert="high|medium|low|unkown">`
+
+### Korrektur durch den Herausgeber
 ```
 <choice>
-   <orig>to</orig>
+   <sic>to</orig>
    <corr>too</corr>
+</choice>
+```
+
+### Normalisierte Schreibung
+```
+<choice>
+  <orig>Clarinette</expan>
+  <reg>Klarinette</reg>
 </choice>
 ```
  
