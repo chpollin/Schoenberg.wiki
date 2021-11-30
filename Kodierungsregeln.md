@@ -2,7 +2,7 @@
 
 * Fett: `<hi rendition="#b">` _[ediarum.Base]_
 * Unterstrichen: `<hi rendition="#u">` _[ediarum.Base]_
-  * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`
+  * `<hi rendition="#u">Bläser-Partituren-Stimmen</hi>`_[ediarum.Base]_
   * `<hi rendition="#uu">` _[ediarum.Base]_
   * gepunktete Unterstreichung: `<hi rendition="#ud">` 
 * Einkreisungen: `rendition="#circle` 
@@ -29,6 +29,8 @@
   <add place="superlinear">etwas</add>
 </subst>
 ```
+_[ediarum.Base]_
+
 ### Hinzufügungen
 
 * Über der Zeile: `<add place="superlinear">` _[ediarum.Base]_
