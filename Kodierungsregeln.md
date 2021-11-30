@@ -49,7 +49,7 @@ von author, addressee, person, unknow
 
 ```
 <choice>
-   <sic>to</orig>
+   <sic>to</sic>
    <corr>too</corr>
 </choice>
 ```
@@ -121,7 +121,7 @@ _[ediarum.Base]_
 
 `<pb n="1" xml:id="page.1"/>`
 
-`<lb/>`
+`<lb/>` _[ediarum.Base]_
 
 Abtrennung im Wort mit Abtrennungszeichen: `<g ref="#typoHyphen"/><lb break="no"/>` _[ediarum.Base]_
 Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>` _[ediarum.Base]_
@@ -135,7 +135,7 @@ Abtrennung im Wort ohne Abtrennungszeichen: `<lb break="no"/>` _[ediarum.Base]_
 
 chars, words, lines, pages
 * Lochung, Ausriss: `<gap reason="lost" quantity="2" unit="chars"/>` _[ediarum.Base]_
-* Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>` 
+* Durchstreichung, Text darunter unleserlich: `<gap rendition="#s" reason="illegible" quantity="2" unit="chars"/>` _[ediarum.Base]_
 
 ### Abkürzungen
 
@@ -155,6 +155,8 @@ Unterführungszeichen:
      <reg>Bei den</reg>
 </choice> 
 ```
+_[ediarum.Base]_
+
 Instrumente
 
 `<term type="instrument" target="http://d-nb.info/gnd/4032300-6">Ctrbss</ref>`
@@ -162,8 +164,8 @@ Instrumente
 ### Position
 Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
 * zentriert: `<p rendition="#c">` _[ediarum.Base]_
-* rechts: `<p rendition="#r">`
-* links: `<p rendition="#l">`
+* rechts: `<p rendition="#r">` _[ediarum.Base]_
+* links: `<p rendition="#l">` _[ediarum.Base]_
 
 `<metamark rendition="#r">I</metamark>`
 
@@ -183,7 +185,7 @@ ggf. in erste Textzeile integrieren: `<p><seg type="salute">Lieber Herr Direktor
 
 
 ### 2 Briefe in einem Dokument
-angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich
+angeklebte, Entwurf auf Rückseite wird normalerweise getrennt in 2 Dokumente, ggf. auch neue `<div>` möglich _[ediarum.Base]_
 
 ### Header
 
@@ -254,9 +256,9 @@ ggf. Kopie, Entwurf
 `<seg type="comment>
     <orig>Ich bin die auserwählte Passage im Originaltext</orig>
     <note xml:id="xxx"><ref target=url"<Korrekturabzug (Probeseite)</ref> von S. 4 (T. 5–12) und du bist meine Sachanmerkung!</note>
- </seg>`
+ </seg>` _[ediarum.Base]_
 
 ### Sonstige
 
-* P.S. `<postscript>`
-* Unterschrift `<signed>`
+* P.S. `<postscript>`_[ediarum.Base]_
+* Unterschrift `<signed>` _[ediarum.Base]_
