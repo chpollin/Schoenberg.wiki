@@ -10,6 +10,7 @@
 * kursiv: `<hi rendition="#i">` _[ediarum.Base]_
 * gesperrt: `<hi rendition="#g">` _[ediarum.Base]_
 * hochgestellt: `<hi rendition="#sup>` _[ediarum.Base]_
+* Anstreichung am Rand ohne spezifischen Ort: `<hi rendition="#mMM>` _[ediarum.Base]_
 * Anstreichung links am Rand: `<p rendition="#ll">` --> "line left"
 * Anstreichung rechts am Rand: `<p rendition="#rl">` --> "line right"
 * Doppelte Anstreichung links am Rand: `<p rendition="#lll">` --> "line line left"
