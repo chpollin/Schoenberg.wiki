@@ -82,9 +82,8 @@ _[ediarum.Base]_
 ```
 ### Überschrift
 
-```
-<head>
-```
+* `<head>`
+
 ### horizontale Trennlinie
 * `<milestone unit="section" rendition="#hr"/>` _[ediarum.Base]_
 
