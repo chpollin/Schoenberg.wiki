@@ -80,6 +80,11 @@ _[ediarum.Base]_
   <item>III. Pierrot lunaire.</item>
 </list>
 ```
+### Überschrift
+
+```
+<head>
+```
 ### horizontale Trennlinie
 * `<milestone unit="section" rendition="#hr"/>` _[ediarum.Base]_
 
