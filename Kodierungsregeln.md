@@ -162,7 +162,7 @@ _[ediarum.Base]_
 
 Instrumente
 
-`<term type="instrument" target="http://d-nb.info/gnd/4032300-6">Ctrbss</ref>`
+`<term type="instrument" target="http://d-nb.info/gnd/4032300-6">Ctrbss</term>`
 
 ### Position
 Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
