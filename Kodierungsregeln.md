@@ -173,9 +173,11 @@ Unterführungszeichen:
 ```
 _[ediarum.Base]_
 
-Instrumente
+Instrumente und andere Sach
 
-`<term type="instrument" target="http://d-nb.info/gnd/4032300-6">Ctrbss</term>`
+`<rs type="term" key="item.1">Trompete</rs>`
+
+Mit Referenz auf das Sachbegriffregister.
 
 ### Position
 Mit @rendition kann jedes Element links, rechts oder in der Mitte zentriert werden. 
@@ -241,12 +243,12 @@ Brieftitel, Projektteam
 
 ```
 <msIdentifier>
-   <settlement><placeName key="#">Washington, D.C.</settlement>
+   <settlement><placeName key="...">Washington, D.C.</settlement>
    <institution ref="http://d-nb.info/gnd/35626-8">The Library of Congress</institution>
    <repository>Music Division</repository>
    <collection>Arnold Schoenberg Collection</collection>
    <altIdentifier>
-      <settlement key="#"><placeName>Wien</placeName></settlement>
+      <settlement key="..."><placeName>Wien</placeName></settlement>
       <institution>Arnold Schönberg Center</institution>
       <idno type="signature">ASCC ID 23854</idno>
    </altIdentifier>
