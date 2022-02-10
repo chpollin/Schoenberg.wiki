@@ -1,10 +1,10 @@
 ### Entitäten (durch Registerfunktion)
 
-* Datum: `<date when="1900-01-01" calendar="#Gregorian"/>`
-* Personenname: `<persName key="person.2">Emil Hertzka</persName>`
-* Organisationsname: `<orgName key="org.3">Kolisch-Quartett</orgName>`
-* Ortsname: `<placeName key="place.1.1">Wien</placeName>`    
-* Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>`
+* Datum: `<date when="1900-01-01" calendar="#Gregorian"/>` [ediarum.Base]
+* Personenname: `<persName key="person.2">Emil Hertzka</persName>` [ediarum.Base]
+* Organisationsname: `<orgName key="org.3">Kolisch-Quartett</orgName>` [ediarum.Base]
+* Ortsname: `<placeName key="place.1.1">Wien</placeName>` [ediarum.Base]     
+* Werktitel: `<bibl sameAs="werke.31">Komm, Gott, Schöpfer, Heiliger Geist</bibl>` [ediarum.Base]
 * Sachbegriffe:
 
 ### Hervorhebungen
