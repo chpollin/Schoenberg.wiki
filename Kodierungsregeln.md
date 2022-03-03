@@ -257,7 +257,7 @@ Brieftitel, Projektteam
 
 
 * Kategorisierung Korrespondenzstück
-Brief, Telegramm, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
+Brief, Telegramm, Karte, Ansichtskarte, Postkarte, Visitenkarte, Vertrag, Prospekt, Rechnungsdokument, Liste;
 ggf. Kopie, Entwurf
 ```
 <textClass>
